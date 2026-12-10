@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About me
 
-- 🧑‍ I am 22 y.o.
+- 🧑‍ I am 23 y.o.
 - 🖥️ I’m Java Backend Developer
 - 🦊 GitLab projects: [Ilya Pukhov](https://gitlab.com/users/IlyaPukhov/groups)
 
